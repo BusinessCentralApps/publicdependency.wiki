@@ -1,3 +1,8 @@
-[google](https://www.google.com)
+[Workshop](https://www.google.com)
 
-[bing](https://www.bing.com)
+[Scenarios](https://www.bing.com)
+
+[Settings](https://www.bing.com)
+
+[Secrets](https://www.bing.com)
+
